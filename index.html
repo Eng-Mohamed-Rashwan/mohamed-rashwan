@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hurghada Tours — Discover the Red Sea</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- ── NAVBAR ─────────────────────────────── -->
+    <nav class="navbar">
+      <div class="nav-inner container">
+        <a class="nav-logo" href="index.html"> HurghadaTours</a>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="tours.html">Tours</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li>
+            <a href="booking.html" class="btn btn-primary nav-cta">Book Now</a>
+          </li>
+        </ul>
+        <div class="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ── HERO ───────────────────────────────── -->
+    <section class="hero">
+      <video class="hero-video" autoplay muted loop playsinline>
+        <source
+          src="assets/videos/12127464_3840_2160_30fps.mp4"
+          type="video/mp4"
+        />
+      </video>
+      <div class="hero-overlay"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-eyebrow">Hurghada, Red Sea, Egypt</div>
+          <h1>Explore the<br /><em>Magic</em> of the<br />Red Sea</h1>
+          <p>
+            Snorkel vibrant coral reefs, ride desert dunes, and discover ancient
+            wonders. Unforgettable adventures start here.
+          </p>
+          <div class="hero-actions">
+            <a href="tours.html" class="btn btn-primary">Browse Tours</a>
+            <a
+              href="about.html"
+              class="btn btn-outline"
+              style="color: #fff; border-color: rgba(255, 255, 255, 0.5)"
+              >Learn More</a
+            >
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="stat-num">200+</div>
+              <div class="stat-label">Tours Available</div>
+            </div>
+            <div>
+              <div class="stat-num">15k+</div>
+              <div class="stat-label">Happy Travellers</div>
+            </div>
+            <div>
+              <div class="stat-num">4.9★</div>
+              <div class="stat-label">Average Rating</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-waves">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none" fill="#ffffff">
+          <path d="M0,60 C360,120 1080,0 1440,60 L1440,120 L0,120 Z" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ── SEARCH BAR ─────────────────────────── -->
+    <div class="container">
+      <div class="search-bar-wrap">
+        <div class="search-bar">
+          <div class="search-field">
+            <label for="s-tour">Tour Type</label>
+            <select id="s-tour">
+              <option value="">All Types</option>
+              <option>Water Sports</option>
+              <option>Desert Adventure</option>
+              <option>Cultural Tours</option>
+              <option>Extreme Sports</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label for="s-date">Travel Date</label>
+            <input type="date" id="s-date" />
+          </div>
+          <div class="search-field">
+            <label for="s-guests">Guests</label>
+            <select id="s-guests">
+              <option>1 Person</option>
+              <option>2 People</option>
+              <option>3–5 People</option>
+              <option>6+ People</option>
+            </select>
+          </div>
+          <a
+            href="tours.html"
+            class="btn btn-primary"
+            style="white-space: nowrap"
+            >🔍 Search Tours</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- ── FEATURED TOURS ─────────────────────── -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Top Picks</span>
+          <h2 class="section-title">Most Popular Tours</h2>
+          <p>
+            Handpicked experiences loved by thousands of travellers every
+            season.
+          </p>
+        </div>
+        <div class="tours-grid" id="featuredGrid">
+          <!-- Filled by JS -->
+        </div>
+        <div style="text-align: center; margin-top: 2.5rem">
+          <a href="tours.html" class="btn btn-outline">View All Tours →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── WHY US ──────────────────────────────── -->
+    <section class="section" style="background: var(--clr-sand)">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Why Choose Us</span>
+          <h2 class="section-title">The Hurghada Tours Difference</h2>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">🏅</div>
+            <h3 class="feature-title">Certified Guides</h3>
+            <p class="feature-desc">
+              All our guides are licensed, multilingual, and trained in first
+              aid.
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">💰</div>
+            <h3 class="feature-title">Best Price Guarantee</h3>
+            <p class="feature-desc">
+              Find a lower price for the same tour and we'll match it — no
+              questions asked.
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🚌</div>
+            <h3 class="feature-title">Free Hotel Transfers</h3>
+            <p class="feature-desc">
+              We pick you up and drop you off at your hotel. No taxis, no
+              hassle.
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🔒</div>
+            <h3 class="feature-title">Safe &amp; Insured</h3>
+            <p class="feature-desc">
+              Every tour is fully insured. Your safety is our top priority.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TESTIMONIALS ──────────────────────── -->
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Reviews</span>
+          <h2 class="section-title">What Travellers Say</h2>
+        </div>
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              "The snorkeling trip to Giftun Island was absolutely magical. The
+              coral reefs are stunning and the crew were so helpful."
+            </p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">SL</div>
+              <div>
+                <div class="reviewer-name">Sophie Laurent</div>
+                <div class="reviewer-country">🇫🇷 France</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              "We did the Luxor day trip and it exceeded all expectations.
+              Mohamed (our guide) was incredibly knowledgeable. Highly
+              recommend!"
+            </p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">JK</div>
+              <div>
+                <div class="reviewer-name">James Keane</div>
+                <div class="reviewer-country">🇬🇧 United Kingdom</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">★★★★☆</div>
+            <p class="review-text">
+              "Desert safari was a blast! The quad biking and Bedouin dinner
+              were highlights of our whole holiday. Kids loved every minute."
+            </p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">MH</div>
+              <div>
+                <div class="reviewer-name">Mia Hoffmann</div>
+                <div class="reviewer-country">🇩🇪 Germany</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FOOTER ─────────────────────────────── -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="nav-logo" href="index.html">🐠 HurghadaTours</a>
+            <p>
+              Your trusted gateway to the wonders of the Red Sea. Based in
+              Hurghada since 2010.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>Explore</h4>
+            <ul>
+              <li><a href="tours.html">All Tours</a></li>
+              <li><a href="tours.html">Water Sports</a></li>
+              <li><a href="tours.html">Desert Adventures</a></li>
+              <li><a href="tours.html">Cultural Tours</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <ul>
+              <li>
+                <a href="mailto:hello@hurghadatours.com"
+                  >hello@hurghadatours.com</a
+                >
+              </li>
+              <li><a href="tel:+201234567890">+20 123 456 7890</a></li>
+              <li><a href="#">Hurghada, Red Sea, Egypt</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2025 HurghadaTours. All rights reserved.</span>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/tours-data.js"></script>
+    <script src="./js/main.js"></script>
+    <script>
+      // Render 3 featured tours on the homepage
+      document.addEventListener("DOMContentLoaded", () => {
+        const grid = document.getElementById("featuredGrid");
+        const featured = toursData.filter((t) => t.badge).slice(0, 3);
+        grid.innerHTML = featured
+          .map(
+            (tour) => `
+        <article class="tour-card" onclick="location.href='details.html?id=${tour.id}'">
+          <div class="card-img">
+            <img src="${tour.image}" alt="${tour.title}" onerror="this.src='https://placehold.co/600x400/0a4d68/ffffff?text=${encodeURIComponent(tour.title)}'">
+            <span class="card-badge">${tour.badge}</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span>🕐 ${tour.duration}</span>
+              <span>👥 ${tour.groupSize}</span>
+            </div>
+            <h3 class="card-title">${tour.title}</h3>
+            <p class="card-desc">${tour.description.substring(0, 90)}…</p>
+            <div class="card-footer">
+              <div class="card-price">$${tour.price} <span>/ person</span></div>
+              <div class="card-rating">⭐ ${tour.rating}</div>
+            </div>
+          </div>
+        </article>
+      `,
+          )
+          .join("");
+      });
+    </script>
+  </body>
+</html>

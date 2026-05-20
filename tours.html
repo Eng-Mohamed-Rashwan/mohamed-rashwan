@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Tours — Hurghada Tours</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .filter-bar { display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:2rem; }
+    .filter-btn {
+      padding:.5rem 1.3rem; border-radius:50px; border:1.5px solid var(--clr-border);
+      font-family:var(--font-body); font-size:.88rem; font-weight:500; cursor:pointer;
+      background:var(--clr-white); color:var(--clr-dark); transition:var(--transition);
+    }
+    .filter-btn:hover, .filter-btn.active {
+      background:var(--clr-ocean); color:var(--clr-white); border-color:var(--clr-ocean);
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar scrolled">
+    <div class="nav-inner container">
+      <a class="nav-logo" style="color:var(--clr-ocean)" href="index.html">🐠 HurghadaTours</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tours.html" class="active">Tours</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="booking.html" class="btn btn-primary nav-cta">Book Now</a></li>
+      </ul>
+      <div class="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <h1>All Tours &amp; Experiences</h1>
+    <p>From the coral reefs to the desert sands — find your perfect adventure.</p>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> <span>›</span> <span>Tours</span>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="filter-bar">
+        <button class="filter-btn active" data-category="All">🌊 All Tours</button>
+        <button class="filter-btn" data-category="Water">🤿 Water Sports</button>
+        <button class="filter-btn" data-category="Adventure">🏜️ Desert Adventure</button>
+        <button class="filter-btn" data-category="Culture">🏛️ Cultural</button>
+        <button class="filter-btn" data-category="Extreme">🪂 Extreme</button>
+      </div>
+      <div class="tours-grid" id="toursGrid">
+        <!-- Filled by tours.js -->
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0">
+        <span style="color:rgba(255,255,255,.5)">© 2025 HurghadaTours</span>
+        <a href="index.html" style="color:var(--clr-reef)">← Back to Home</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/tours-data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/tours.js"></script>
+  <script>
+    // Use placeholder images if real ones don't exist
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('.card-img img').forEach(img => {
+        img.onerror = function() {
+          this.src = `https://placehold.co/600x400/0a4d68/ffffff?text=${encodeURIComponent(this.alt)}`;
+        };
+      });
+    });
+  </script>
+</body>
+</html>

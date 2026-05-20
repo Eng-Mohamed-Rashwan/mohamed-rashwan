@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Hurghada Tours</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar scrolled">
+    <div class="nav-inner container">
+      <a class="nav-logo" style="color:var(--clr-ocean)" href="index.html">🐠 HurghadaTours</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tours.html">Tours</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="booking.html" class="btn btn-primary nav-cta">Book Now</a></li>
+      </ul>
+      <div class="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <h1>Get in Touch</h1>
+    <p>We're here to help. Expect a reply within a few hours.</p>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> <span>›</span> <span>Contact</span>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <div>
+            <span class="section-label">Reach Us</span>
+            <h2 class="section-title" style="font-size:1.8rem">We'd Love to Hear From You</h2>
+            <p style="color:var(--clr-muted);margin-top:.7rem;line-height:1.8">
+              Have a question about a tour? Need a group booking? Or just want to say hello?
+              Our friendly team is available 7 days a week.
+            </p>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <h4>Phone &amp; WhatsApp</h4>
+              <p>+20 123 456 7890</p>
+              <p>Available 8am–10pm daily</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <h4>Email</h4>
+              <p>hello@hurghadatours.com</p>
+              <p>Reply within 2–4 hours</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h4>Office Address</h4>
+              <p>Sheraton Street, Marina District</p>
+              <p>Hurghada, Red Sea Governorate, Egypt</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <h4>Office Hours</h4>
+              <p>Sunday – Thursday: 9am – 6pm</p>
+              <p>Friday – Saturday: 10am – 4pm</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="form-card">
+          <h3 style="font-family:var(--font-display);color:var(--clr-ocean);font-size:1.3rem;margin-bottom:1.5rem">Send a Message</h3>
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cFirstName">First Name</label>
+                <input type="text" id="cFirstName" class="form-control" placeholder="Your name" required>
+              </div>
+              <div class="form-group">
+                <label for="cEmail">Email</label>
+                <input type="email" id="cEmail" class="form-control" placeholder="your@email.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="cSubject">Subject</label>
+              <select id="cSubject" class="form-control">
+                <option>Question about a tour</option>
+                <option>Group booking enquiry</option>
+                <option>Change or cancel a booking</option>
+                <option>General enquiry</option>
+                <option>Feedback</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="cMessage">Message</label>
+              <textarea id="cMessage" class="form-control" placeholder="Tell us how we can help…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:.9rem">
+              Send Message ✈️
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Map placeholder -->
+  <div style="background:var(--clr-sand);height:280px;display:flex;align-items:center;justify-content:center;color:var(--clr-muted);font-size:1.1rem">
+    📍 Map — Embed Google Maps iframe here
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0">
+        <span style="color:rgba(255,255,255,.5)">© 2025 HurghadaTours</span>
+        <a href="index.html" style="color:var(--clr-reef)">← Back to Home</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
